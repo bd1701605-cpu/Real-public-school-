@@ -1,0 +1,5 @@
+{
+  "name": "Real public School",
+  "description": "Extract text from images with high accuracy using Gemini AI.",
+  "requestFramePermissions": ["camera"]
+}
